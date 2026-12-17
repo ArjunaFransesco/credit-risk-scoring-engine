@@ -173,5 +173,5 @@ Calculates real-time risk scores for an applicant payload:
 - **Portfolio Website:** [https://github.com/ArjunaFransesco/arjuna-portfolio](https://github.com/ArjunaFransesco/arjuna-portfolio)
 
 
-<!-- Last Maintenance Audit: 2026-12-16 -->
+<!-- Last Maintenance Audit: 2026-12-17 -->
 <!-- Audit Sync: 09:01:18.525103 #23 -->
